@@ -11,6 +11,7 @@ public class PingCommand {
     }
 }
 ```
+All commands' first parameter in dcf4j must be an IMessage.
 
 Before any of your commands will work, you have the register them, this can be done with the CommandDispatcher class, as shown below:
 
